@@ -1,0 +1,2 @@
+Modele,K,Temps_s,Clients_classes,Bruit,Bruit_pct,Couverture_pct,Raison,Valide,Silhouette,Davies_Bouldin,Calinski_Harabasz,AIC,BIC,eps,min_samples
+K-Means,3,0.045226700021885335,2238,0,0.0,100.0,,True,0.2226660568327707,1.636875658960661,808.5385284227165,,,,
