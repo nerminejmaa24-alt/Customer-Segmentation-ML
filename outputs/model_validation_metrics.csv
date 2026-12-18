@@ -1,0 +1,9 @@
+Metrique,Valeur
+Nombre de clients,2238.0
+Nombre de clusters,3.0
+Score silhouette,0.2226660568327707
+Davies-Bouldin,1.636875658960661
+Calinski-Harabasz,808.5385284227165
+Valeurs manquantes,0.0
+Doublons,0.0
+Clients sans recommandation,0.0

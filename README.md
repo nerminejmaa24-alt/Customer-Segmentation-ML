@@ -155,7 +155,7 @@ Sur une copie du dépôt avec les résultats fournis, tester les 13 pages sans r
 .\.venv\Scripts\python.exe -X utf8 check_dashboard.py
 ```
 
-Pour contrôler aussi les fichiers intermédiaires générés localement, lancer au préalable `run_pipeline.py`. Cette commande recalcule les résultats.
+Les [figures du rapport](report_assets/), les [graphiques scientifiques](outputs/figures/) et les [résultats du pipeline](outputs/) sont inclus. Après installation des dépendances, les commandes suivantes vérifient les fichiers fournis. Exécuter `run_pipeline.py` uniquement pour recalculer les résultats.
 
 ```powershell
 .\.venv\Scripts\python.exe run_checks.py --dashboard

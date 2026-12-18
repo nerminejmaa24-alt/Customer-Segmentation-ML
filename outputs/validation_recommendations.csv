@@ -1,0 +1,4 @@
+Cluster,Nombre_Clients,Segment,Produit_Prefere,Recommandation,Types_Segments,Types_Recommandations
+0,669,Clients réguliers,Vins,Points de fidélité et vente croisée personnalisée autour de la catégorie Vins pour développer le panier moyen.,1,1
+1,677,Clients occasionnels,Vins,Coupon de découverte ciblé pour la catégorie Vins. Relance si le délai depuis le dernier achat dépasse le seuil de campagne.,1,1
+2,892,Clients VIP,Vins,Programme VIP et récompenses exclusives sur la gamme premium (Vins).,1,1

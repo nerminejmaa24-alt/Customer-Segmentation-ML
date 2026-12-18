@@ -13,7 +13,7 @@ Créer un dépôt GitHub vide, privé au départ, sans README automatique. Véri
 Ouvrir le dossier contenant app.py. Exécuter les commandes du README pour installer et vérifier le projet avant la publication. Le dépôt local est initialisé sur la branche main. Sur une nouvelle copie sans dépôt, exécuter d’abord `git init -b main`.
 
 ```powershell
-git add .gitignore .streamlit/config.toml *.py *.md requirements.txt launch_dashboard.bat data/marketing_campaign.csv outputs
+git add .gitignore .streamlit/config.toml *.py *.md requirements.txt launch_dashboard.bat data/marketing_campaign.csv outputs report_assets
 git status --short
 git diff --cached --stat
 .\.venv\Scripts\python.exe -m pip check
@@ -22,7 +22,7 @@ git diff --cached --stat
 
 Examiner le contenu indexé et vérifier les données autorisées. Si un dépôt existe déjà, vérifier sa racine, sa branche et ses remotes avant toute opération. Les exclusions de .gitignore ne retirent pas de l’historique un fichier déjà suivi. Les PNG du dossier report_assets sont facultatifs sur le Cloud.
 
-Conserver les CSV utilisés par les vues, les exemples et les deux fichiers Joblib de confiance `outputs/kmeans_model.pkl` et `outputs/scaler.pkl`. Les graphiques sont générés par Plotly. La figure 31 illustre le README. Les CSV temporaires exclus sont recréés par le pipeline local. Après autorisation de publier, utiliser l’adresse réelle fournie par GitHub.
+Conserver les CSV utilisés par les vues, les exemples et les deux fichiers Joblib de confiance `outputs/kmeans_model.pkl` et `outputs/scaler.pkl`. Les graphiques sont générés par Plotly. La figure 31 illustre le README. Les CSV intermédiaires sont inclus pour les contrôles et la rédaction du rapport. Après autorisation de publier, utiliser l’adresse réelle fournie par GitHub.
 
 ```powershell
 git commit -m "Segmentation client et validation"

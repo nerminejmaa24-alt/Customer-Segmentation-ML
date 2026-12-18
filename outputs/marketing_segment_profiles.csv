@@ -1,0 +1,4 @@
+Cluster,Income,Total_Spending,Total_Purchases,Recency,NumWebVisitsMonth,Nombre_Clients,Pourcentage_Clients,Produit_Prefere,Segment,Recommandation
+0,46885.78,275.74,9.47,50.12,6.03,669,29.89,Vins,Clients réguliers,Points de fidélité et vente croisée personnalisée autour de la catégorie Vins pour développer le panier moyen.
+1,30784.73,124.58,6.35,48.14,6.94,677,30.25,Vins,Clients occasionnels,Coupon de découverte ciblé pour la catégorie Vins. Relance si le délai depuis le dernier achat dépasse le seuil de campagne.
+2,72490.47,1217.83,19.54,49.13,3.56,892,39.86,Vins,Clients VIP,Programme VIP et récompenses exclusives sur la gamme premium (Vins).

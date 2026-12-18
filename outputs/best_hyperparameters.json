@@ -1,0 +1,45 @@
+{
+  "K-Means": {
+    "params": {
+      "n_clusters": 2,
+      "init": "random",
+      "n_init": 10,
+      "max_iter": 300,
+      "random_state": 42
+    },
+    "critere": "Silhouette",
+    "valeur": 0.31802271455805475,
+    "couverture": 100.0
+  },
+  "Agglomerative": {
+    "params": {
+      "n_clusters": 2,
+      "linkage": "complete",
+      "metric": "euclidean"
+    },
+    "critere": "Silhouette",
+    "valeur": 0.8549616289486885,
+    "couverture": 100.0
+  },
+  "DBSCAN": {
+    "params": {
+      "eps": 1.2753,
+      "min_samples": 14
+    },
+    "critere": "Silhouette",
+    "valeur": 0.12591464312017236,
+    "couverture": 89.3296089385475
+  },
+  "GMM": {
+    "params": {
+      "n_components": 10,
+      "covariance_type": "full",
+      "n_init": 5,
+      "random_state": 42,
+      "max_iter": 500
+    },
+    "critere": "BIC",
+    "valeur": 3180.2018565561348,
+    "couverture": 100.0
+  }
+}
